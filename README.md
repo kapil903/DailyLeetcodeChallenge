@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [0867-transpose-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0867-transpose-matrix) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1207-unique-number-of-occurrences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1207-unique-number-of-occurrences) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1207-unique-number-of-occurrences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1207-unique-number-of-occurrences) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -174,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1232-check-if-it-is-a-straight-line) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
