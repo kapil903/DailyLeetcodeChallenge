@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1207-unique-number-of-occurrences) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
 | [1207-unique-number-of-occurrences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1207-unique-number-of-occurrences) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2418-sort-the-people](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2418-sort-the-people) |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2600-k-items-with-the-maximum-sum) |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0791-custom-sort-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0791-custom-sort-string) |
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2418-sort-the-people](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2418-sort-the-people) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
