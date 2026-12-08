@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3683-earliest-time-to-finish-one-task](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3940-limit-occurrences-in-sorted-array) |
