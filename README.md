@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3683-earliest-time-to-finish-one-task](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3701-compute-alternating-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3701-compute-alternating-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3745-maximize-expression-of-three-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3745-maximize-expression-of-three-elements) |
 | [3833-count-dominant-indices](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3833-count-dominant-indices) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3925-concatenate-array-with-reverse](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3925-concatenate-array-with-reverse) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2600-k-items-with-the-maximum-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3745-maximize-expression-of-three-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3745-maximize-expression-of-three-elements) |
 ## Math
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2418-sort-the-people) |
 | [3467-transform-array-by-parity](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3467-transform-array-by-parity) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3745-maximize-expression-of-three-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3745-maximize-expression-of-three-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
@@ -247,5 +250,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3745-maximize-expression-of-three-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3745-maximize-expression-of-three-elements) |
 | [3833-count-dominant-indices](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3833-count-dominant-indices) |
 <!---LeetCode Topics End-->
