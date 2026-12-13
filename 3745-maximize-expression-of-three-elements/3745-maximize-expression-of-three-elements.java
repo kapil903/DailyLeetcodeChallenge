@@ -1,6 +1,17 @@
 class Solution {
     public int maximizeExpressionOfThree(int[] nums) {
-        Arrays.sort(nums);
-        return nums[nums.length - 1] + nums[nums.length - 2] - nums[0];
+        int max = Integer.MIN_VALUE;
+        int secMax = Integer.MIN_VALUE;
+        int min = Integer.MAX_VALUE;
+        for(int num : nums){
+            if(num > max){
+                secMax = max;
+                max = num;
+            }else if(num > secMax){
+                secMax = num;
+            }
+            min = Math.min(num, min);
+        }
+        return max + secMax - min;
     }
 }
