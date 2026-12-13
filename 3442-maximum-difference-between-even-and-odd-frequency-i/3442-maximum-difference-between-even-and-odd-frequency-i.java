@@ -2,17 +2,19 @@ class Solution {
     public int maxDifference(String s) {
         int minEven = s.length();
         int maxOdd = 0;
-        Map<Character, Integer> mpp = new HashMap<>();
+       int[] hash = new int[26];
         for(char ch : s.toCharArray()){
-            mpp.put(ch, mpp.getOrDefault(ch, 0) + 1);
+            hash[ch - 'a']++;
         }
-        for(char key : mpp.keySet()){
-            int num = mpp.get(key);
-            if(num % 2 == 0){
-                minEven = Math.min(num, minEven);
-            }else{
-                maxOdd = Math.max(num, maxOdd);
+        for(int num : hash){
+            if(num != 0){
+                if(num % 2 == 0){
+                    minEven = Math.min(num, minEven);
+                }else{
+                    maxOdd = Math.max(num, maxOdd);
+                }
             }
+            
         }
         return maxOdd - minEven;
     }
