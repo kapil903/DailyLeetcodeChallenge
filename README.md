@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3364-minimum-positive-sum-subarray) |
 | [3467-transform-array-by-parity](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
 | [3683-earliest-time-to-finish-one-task](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3701-compute-alternating-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3701-compute-alternating-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Greedy
 |  |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3467-transform-array-by-parity](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3467-transform-array-by-parity) |
+| [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
 ## String Matching
 |  |
 | ------- |
