@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1518-water-bottles](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1518-water-bottles) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0443-string-compression](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0443-string-compression) |
 | [0791-custom-sort-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0791-custom-sort-string) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1518-water-bottles) |
 | [2169-count-operations-to-obtain-zero](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2169-count-operations-to-obtain-zero) |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
 | [0137-single-number-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0137-single-number-ii) |
 ## Prefix Sum
 |  |
