@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3745-maximize-expression-of-three-elements) |
 | [3833-count-dominant-indices](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3833-count-dominant-indices) |
+| [3866-first-unique-even-element](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3866-first-unique-even-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3925-concatenate-array-with-reverse](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3925-concatenate-array-with-reverse) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3866-first-unique-even-element](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3866-first-unique-even-element) |
 ## Greedy
 |  |
 | ------- |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3467-transform-array-by-parity](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3467-transform-array-by-parity) |
 | [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
+| [3866-first-unique-even-element](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3866-first-unique-even-element) |
 ## String Matching
 |  |
 | ------- |
