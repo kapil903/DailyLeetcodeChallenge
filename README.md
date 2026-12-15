@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0137-single-number-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0137-single-number-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [0867-transpose-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0867-transpose-matrix) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0989-add-to-array-form-of-integer](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0989-add-to-array-form-of-integer) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1518-water-bottles](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1518-water-bottles) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0791-custom-sort-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0791-custom-sort-string) |
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
