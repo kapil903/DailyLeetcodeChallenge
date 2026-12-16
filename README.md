@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2574-left-and-right-sum-differences) |
 | [2678-number-of-senior-citizens](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2678-number-of-senior-citizens) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3046-split-the-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3046-split-the-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2062-count-vowel-substrings-of-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2418-sort-the-people](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2418-sort-the-people) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3046-split-the-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3046-split-the-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3046-split-the-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3046-split-the-array) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3467-transform-array-by-parity](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3467-transform-array-by-parity) |
 | [3663-find-the-least-frequent-digit](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3663-find-the-least-frequent-digit) |
