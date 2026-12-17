@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1529-minimum-suffix-flips](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1529-minimum-suffix-flips) |
+| [1678-goal-parser-interpretation](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1678-goal-parser-interpretation) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1844-replace-all-digits-with-characters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1844-replace-all-digits-with-characters) |
