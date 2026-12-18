@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3046-split-the-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3046-split-the-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3131-find-the-integer-added-to-array-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3364-minimum-positive-sum-subarray) |
