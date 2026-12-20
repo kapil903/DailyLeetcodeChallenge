@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0383-ransom-note) |
 | [0567-permutation-in-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0791-custom-sort-string) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0165-compare-version-numbers) |
+| [0383-ransom-note](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0383-ransom-note) |
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
