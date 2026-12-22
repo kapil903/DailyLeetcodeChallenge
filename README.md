@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0165-compare-version-numbers) |
 | [0443-string-compression](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0844-backspace-string-compare) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2367-number-of-arithmetic-triplets) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0791-custom-sort-string) |
+| [0844-backspace-string-compare](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0844-backspace-string-compare) |
 | [0859-buddy-strings](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0289-game-of-life) |
+| [0844-backspace-string-compare](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1518-water-bottles) |
 | [2169-count-operations-to-obtain-zero](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2169-count-operations-to-obtain-zero) |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0844-backspace-string-compare) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1544-make-the-string-great) |
