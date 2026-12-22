@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3110-score-of-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3110-score-of-a-string) |
+| [3174-clear-digits](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3174-clear-digits) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2553-separate-the-digits-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2553-separate-the-digits-in-an-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2562-find-the-array-concatenation-value) |
+| [3174-clear-digits](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3174-clear-digits) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3701-compute-alternating-sum) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1544-make-the-string-great) |
+| [3174-clear-digits](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
