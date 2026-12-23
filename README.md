@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1773-count-items-matching-a-rule](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1773-count-items-matching-a-rule) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1833-maximum-ice-cream-bars](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1529-minimum-suffix-flips](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1529-minimum-suffix-flips) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1833-maximum-ice-cream-bars](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2600-k-items-with-the-maximum-sum) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1619-mean-of-array-after-removing-some-elements) |
+| [1833-maximum-ice-cream-bars](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
 | [2418-sort-the-people](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2418-sort-the-people) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3467-transform-array-by-parity](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3467-transform-array-by-parity) |
@@ -375,4 +378,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2063-vowels-of-all-substrings](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2063-vowels-of-all-substrings) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
