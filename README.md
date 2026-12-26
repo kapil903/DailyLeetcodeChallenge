@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0989-add-to-array-form-of-integer) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1207-unique-number-of-occurrences) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1207-unique-number-of-occurrences) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1108-defanging-an-ip-address](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1108-defanging-an-ip-address) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1529-minimum-suffix-flips](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1529-minimum-suffix-flips) |
 | [1544-make-the-string-great](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1544-make-the-string-great) |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0383-ransom-note) |
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3046-split-the-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/3046-split-the-array) |
