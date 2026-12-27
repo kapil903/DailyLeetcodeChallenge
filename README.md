@@ -418,4 +418,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
+## Database
+|  |
+| ------- |
+| [0550-game-play-analysis-iv](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0550-game-play-analysis-iv) |
 <!---LeetCode Topics End-->
