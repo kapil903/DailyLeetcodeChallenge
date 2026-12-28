@@ -1,0 +1,1 @@
+select p.product_name, t.total as unit from Products p join (select product_id, month(order_date) month, year(order_date) year, sum(unit) total from Orders where month(order_date) = 2 and year(order_date) = 2020 group by product_id, month(order_date), year(order_date)) t on p.product_id = t.product_id and t.total >= 100;
