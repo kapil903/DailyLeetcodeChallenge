@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1773-count-items-matching-a-rule](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1773-count-items-matching-a-rule) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2262-total-appeal-of-a-string) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1833-maximum-ice-cream-bars](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1833-maximum-ice-cream-bars) |
 | [2418-sort-the-people](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2418-sort-the-people) |
