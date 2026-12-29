@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
 | [0697-degree-of-an-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0697-degree-of-an-array) |
 | [0846-hand-of-straights](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0846-hand-of-straights) |
+| [0848-shifting-letters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0848-shifting-letters) |
 | [0867-transpose-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0867-transpose-matrix) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0791-custom-sort-string) |
 | [0844-backspace-string-compare](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0844-backspace-string-compare) |
+| [0848-shifting-letters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0848-shifting-letters) |
 | [0859-buddy-strings](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0890-find-and-replace-pattern](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0890-find-and-replace-pattern) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0848-shifting-letters) |
 | [2256-minimum-average-difference](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2270-number-of-ways-to-split-array) |
 | [2485-find-the-pivot-integer](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/2485-find-the-pivot-integer) |
