@@ -435,4 +435,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0550-game-play-analysis-iv](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0550-game-play-analysis-iv) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1795-rearrange-products-table](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1795-rearrange-products-table) |
 <!---LeetCode Topics End-->
