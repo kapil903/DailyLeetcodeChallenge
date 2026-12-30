@@ -440,4 +440,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1661-average-time-of-process-per-machine](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1661-average-time-of-process-per-machine) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1795-rearrange-products-table](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1795-rearrange-products-table) |
+| [1934-confirmation-rate](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1934-confirmation-rate) |
 <!---LeetCode Topics End-->
