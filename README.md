@@ -435,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0550-game-play-analysis-iv](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0550-game-play-analysis-iv) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1341-movie-rating](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1341-movie-rating) |
 | [1393-capital-gainloss](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1393-capital-gainloss) |
 | [1517-find-users-with-valid-e-mails](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1517-find-users-with-valid-e-mails) |
 | [1661-average-time-of-process-per-machine](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1661-average-time-of-process-per-machine) |
