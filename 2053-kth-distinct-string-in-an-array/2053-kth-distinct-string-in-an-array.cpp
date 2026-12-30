@@ -3,24 +3,19 @@ public:
     string kthDistinct(vector<string>& nums, int k) {
         int n = nums.size();
         string temp ="";
-        vector<string>ans;
-        unordered_map<string , int>mp;
+        map<string , int>mpp;
         for(int i =0; i<n ; i++){
-            mp[nums[i]]++;
-        }
-        for(int i =0; i<n; i++){
-            if(mp[nums[i]] == 1){
-                ans.push_back(nums[i]);
-            }
+            mpp[nums[i]]++;
         }
         int count =0;
-        for(int i =0; i<ans.size(); i++){
-            count++;
-            if(count ==k){
-                temp = ans[i];
-                break;
+        for(int i =0; i<n; i++){
+            if(mpp[nums[i]] == 1){
+                count++;
+                if(count ==k){
+                    return nums[i];
+                }
             }
         }
-        return temp;
+        return "";
     }
 };
