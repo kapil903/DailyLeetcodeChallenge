@@ -442,4 +442,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1795-rearrange-products-table](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1795-rearrange-products-table) |
 | [1934-confirmation-rate](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1934-confirmation-rate) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
