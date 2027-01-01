@@ -434,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0550-game-play-analysis-iv](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0550-game-play-analysis-iv) |
+| [0577-employee-bonus](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0577-employee-bonus) |
 | [1280-students-and-examinations](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1280-students-and-examinations) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/1341-movie-rating) |
