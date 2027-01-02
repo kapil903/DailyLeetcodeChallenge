@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0057-insert-interval](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0074-search-a-2d-matrix) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0165-compare-version-numbers) |
 | [0443-string-compression](https://github.com/kapil903/DailyLeetcodeChallenge/tree/master/0443-string-compression) |
